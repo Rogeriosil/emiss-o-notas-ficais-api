@@ -1,0 +1,20 @@
+{
+  "name": "emissao-de-notas-fiscais",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sistema de emissão de notas com Frontend (React), Backend (Node/Express) e Worker (Python) para importar Excel.",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install && npm install",
+    "dev": "concurrently -k -n BACKEND,FRONTEND,WORKER -c auto \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:worker\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:worker": "wait-on http://localhost:3333/health && cd worker-python && py -m pip install -r requirements.txt && py worker_importar_excel.py",
+    "start": "concurrently -k -n BACKEND,FRONTEND -c auto \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "npm --prefix backend run start",
+    "start:frontend": "npm --prefix frontend run preview"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "wait-on": "^8.0.0"
+  }
+}

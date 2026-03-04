@@ -1,0 +1,371 @@
+:root{
+  --brand1:#1fb6a6;
+  --brand2:#39d0c2;
+  --bg:#f4f7fb;
+  --card:rgba(255,255,255,.8);
+  --text:#0f172a;
+  --muted:#64748b;
+}
+
+body{
+  margin:0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.pro-app{
+  padding: 30px;
+}
+
+.pro-topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.pro-title h1{
+  margin:0;
+  font-size:22px;
+}
+
+.pro-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+@media (max-width:900px){
+  .pro-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+.pro-glass{
+  background:var(--card);
+  padding:20px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.pro-input,
+.pro-select{
+  width:100%;
+  height:42px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  padding:0 12px;
+  margin-bottom:10px;
+}
+
+.pro-btn{
+  height:42px;
+  border:none;
+  border-radius:12px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.pro-btn-primary{
+  background:linear-gradient(90deg,var(--brand1),var(--brand2));
+  color:white;
+  width:100%;
+}
+
+.pro-tablewrap{
+  overflow:auto;
+  margin-top:20px;
+}
+
+.pro-table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:900px;
+}
+
+.pro-table th{
+  text-align:left;
+  padding:12px;
+  font-size:12px;
+  color:var(--muted);
+  border-bottom:1px solid #eee;
+}
+
+.pro-table td{
+  padding:12px;
+  border-bottom:1px solid #f0f0f0;
+}
+
+.pro-badge{
+  padding:5px 10px;
+  border-radius:20px;
+  font-size:12px;
+  background:#eee;
+}
+
+
+/* =========================
+   PRO UI – acabamento “tablet”
+   Cole no FINAL do pro-ui.css
+========================= */
+
+/* fundo geral (igual app moderno) */
+html, body {
+  height: 100%;
+}
+
+body{
+  background: radial-gradient(1200px 500px at 20% 0%, rgba(35, 194, 186,.18), transparent 60%),
+              radial-gradient(900px 500px at 85% 10%, rgba(80, 140, 255,.18), transparent 55%),
+              linear-gradient(180deg, #f4f7fb, #eef3f8);
+  color:#1f2937;
+}
+
+/* container */
+.pro-app{
+  min-height: 100vh;
+  padding: 22px 18px 40px;
+}
+
+/* largura “bonita” */
+.pro-shell{
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* topo */
+.pro-topbar{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.pro-title h1{
+  margin:0;
+  font-size: 28px;
+  letter-spacing: -0.5px;
+  font-weight: 800;
+}
+
+.pro-title small{
+  display:block;
+  margin-top: 4px;
+  opacity:.75;
+  font-weight: 600;
+}
+
+/* botões do topo */
+.pro-actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.pro-iconbtn{
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,.10);
+  background: rgba(255,255,255,.75);
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+  cursor:pointer;
+  font-size: 18px;
+  line-height: 1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.pro-iconbtn:hover{
+  transform: translateY(-1px);
+}
+
+.pro-btn{
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,.10);
+  background: rgba(255,255,255,.75);
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pro-btn-ghost{
+  background: rgba(255,255,255,.55);
+}
+
+.pro-btn-primary{
+  border: 0;
+  color: #fff;
+  background: linear-gradient(90deg, #10b981, #0ea5e9);
+  box-shadow: 0 14px 35px rgba(16,185,129,.18);
+}
+
+.pro-btn-primary:hover{
+  filter: brightness(0.98);
+  transform: translateY(-1px);
+}
+
+/* mensagem (ex: “Nota emitida!”) */
+.pro-msg{
+  margin: 10px 0 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(16,185,129,.12);
+  border: 1px solid rgba(16,185,129,.22);
+  font-weight: 700;
+}
+
+/* ===== “tablet frame” ===== */
+.pro-tablet{
+  position: relative;
+  padding: 26px;
+  border-radius: 26px;
+  background: rgba(255,255,255,.35);
+  border: 1px solid rgba(0,0,0,.08);
+  box-shadow: 0 35px 80px rgba(15, 23, 42, .18);
+}
+
+/* moldura externa azulada (igual foto) */
+.pro-tablet:before{
+  content:"";
+  position:absolute;
+  inset: -14px;
+  border-radius: 32px;
+  background:
+    linear-gradient(90deg, rgba(59,130,246,.18), rgba(16,185,129,.18));
+  filter: blur(0px);
+  z-index: -1;
+}
+
+/* vidrinho dentro */
+.pro-glass{
+  background: rgba(255,255,255,.78);
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(0,0,0,.10);
+  backdrop-filter: blur(10px);
+}
+
+.pro-pad{
+  padding: 18px;
+}
+
+/* grid 2 colunas */
+.pro-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.pro-cardtitle h2{
+  margin:0;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.pro-cardtitle p{
+  margin: 4px 0 12px;
+  opacity: .75;
+  font-weight: 600;
+}
+
+/* campos */
+.pro-field{ margin-bottom: 10px; }
+
+.pro-label{
+  display:block;
+  font-size: 12px;
+  font-weight: 800;
+  opacity: .75;
+  margin-bottom: 6px;
+}
+
+.pro-row{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.pro-input, .pro-select{
+  width:100%;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,.12);
+  background: rgba(255,255,255,.85);
+  padding: 0 12px;
+  outline: none;
+}
+
+.pro-input:focus, .pro-select:focus{
+  border-color: rgba(14,165,233,.55);
+  box-shadow: 0 0 0 4px rgba(14,165,233,.15);
+}
+
+/* tabela estilo Excel */
+.pro-tablecard{ margin-top: 16px; }
+
+.pro-tablehead{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+}
+
+.pro-tablewrap{
+  overflow:auto;
+  border-radius: 14px;
+}
+
+.pro-table{
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 1050px;
+  background: #fff;
+}
+
+.pro-table thead th{
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #f5f7fb;
+  color: #111827;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 12px 12px;
+  border-bottom: 1px solid rgba(0,0,0,.10);
+  white-space: nowrap;
+  text-align:left;
+}
+
+.pro-table tbody td{
+  padding: 12px 12px;
+  border-bottom: 1px solid rgba(0,0,0,.06);
+  color: #111827;
+  font-size: 13px;
+}
+
+.pro-table tbody tr:nth-child(even){ background:#fafbff; }
+.pro-table tbody tr:hover{ background:#eef5ff; }
+
+.pro-muted{ color:#6b7280 !important; }
+
+/* rodapé hint */
+.pro-footerhint{
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: .75;
+  font-weight: 700;
+}
+
+/* responsivo */
+@media (max-width: 980px){
+  .pro-grid{ grid-template-columns: 1fr; }
+  .pro-row{ grid-template-columns: 1fr; }
+  .pro-topbar{ align-items:flex-start; flex-direction:column; }
+}
